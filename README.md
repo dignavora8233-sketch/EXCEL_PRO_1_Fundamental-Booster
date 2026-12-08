@@ -1,11 +1,14 @@
-# 📊 FUNDAMENTAL BOOSTER – PR.1
-## Excel Functions & Data Analysis Project
+# 📊 Excel PR.1 – Fundamental Booster
 
-Welcome to my **Fundamental Booster – PR.1** project!
+## 🚀 Project Overview
 
-This project is created using **Microsoft Excel** to understand and practice fundamental to intermediate Excel functions. The main objective of this project is to learn how Excel formulas, logical functions, lookup functions, text functions, date and time functions, and data analysis techniques work with real datasets.
+Welcome to **Excel PR.1 – Fundamental Booster**, a practical Microsoft Excel project designed to strengthen spreadsheet skills and develop a strong understanding of data analysis, formulas, functions, lookups, calculations, and dynamic reporting.
 
-This project includes student performance analysis, sales analysis, employee salary analysis, dynamic lookups, conditional calculations, and data filtering.
+This project focuses on applying Excel concepts to real-world style datasets such as Student Records, Sales Data, and Employee Information.
+
+The main goal of this project is to understand how Excel formulas work, perform calculations accurately, organize information, and generate meaningful insights from raw data.
+
+Through this project, I practiced basic to advanced Excel functions and improved my logical thinking, problem-solving, and data-handling skills.
 
 ---
 
@@ -13,347 +16,371 @@ This project includes student performance analysis, sales analysis, employee sal
 
 The main objectives of this project are:
 
-- Understand Excel fundamentals and formulas.
-- Learn Relative and Absolute Cell References.
-- Apply IF, Nested IF, AND, and OR functions.
-- Perform conditional calculations using COUNTIFS, SUMIFS, and AVERAGEIFS.
-- Retrieve information using VLOOKUP and XLOOKUP.
-- Practice XMATCH and INDEX/MATCH functions.
-- Manipulate text using Excel text functions.
-- Understand INDIRECT and OFFSET functions.
-- Perform Date and Time calculations.
-- Apply mathematical functions.
-- Filter records based on specific conditions.
-- Improve data presentation using formatting and data validation.
+- Understand Excel formulas and functions.
+- Learn relative and absolute cell references.
+- Perform calculations using mathematical functions.
+- Apply logical conditions using IF, AND, and OR.
+- Analyze student performance using conditional functions.
+- Retrieve information dynamically using lookup functions.
+- Work with dates and text functions.
+- Calculate sales summaries using SUMIF and other functions.
+- Create dynamic calculations using OFFSET and INDIRECT.
+- Extract specific records using FILTER.
+- Analyze employee salaries and departmental information.
+- Improve data accuracy and spreadsheet management.
 
 ---
 
-## 🗂️ Project Workbook Structure
+## 🛠️ Tools & Technologies
 
-This project contains **7 worksheets**.
-
-| No. | Worksheet Name | Description |
-|---|---|---|
-| 1 | Students Grade | Original student dataset |
-| 2 | Sales Data | Original sales dataset |
-| 3 | Employee Data | Original employee dataset |
-| 4 | Student Analysis | Student performance and formula analysis |
-| 5 | Sales Analysis | Sales calculations and lookup analysis |
-| 6 | Employee Analysis | Employee salary and joining date analysis |
-| 7 | Project Instructions | Project topics and instructions |
+| Tool | Purpose |
+|---|---|
+| Microsoft Excel / Compatible Spreadsheet Software | Data analysis and calculations |
+| Excel Formulas | Automating calculations |
+| Excel Functions | Data processing and analysis |
+| Tables and Formatting | Organizing information |
+| Lookup Functions | Searching and retrieving records |
 
 ---
 
-## 📁 Dataset Information
+## 📁 Project Structure
 
-### 1. Students Grade
+This project contains three main datasets:
 
-This sheet contains student information and academic performance.
+### 1. 🎓 Student Sheet
 
-**Columns:**
+The Student Sheet contains student information and academic performance records.
+
+**Main Columns:**
 - Student ID
-- Name
-- Math
-- Science
-- English
+- Student Name
+- Math Marks
+- Science Marks
+- English Marks
 - Enrollment Date
+- Total Marks
+- Percentage
+- Grade
+- Subject-wise Conditions
+- Email Address
+- Enrollment Date Analysis
 
-**Purpose:** Used for student grade classification, subject-wise counting, text manipulation, date analysis, and student filtering.
+**Functions Practiced:**
 
-### 2. Sales Data
+- IF
+- Nested IF
+- IF with AND
+- COUNTIFS
+- AVERAGEIF
+- AVERAGEIFS
+- VLOOKUP
+- FILTER
+- ROUND
+- ROUNDUP
+- ROUNDDOWN
+- ABS
+- YEAR
+- MONTH
+- DAY
+- TEXT
+- LOWER
+- SUBSTITUTE
+- TRIM
 
-This sheet contains sales-related information.
+**Key Learning Outcomes:**
 
-**Columns:**
+- Classified students based on their percentage.
+- Calculated total marks and percentages.
+- Identified students scoring above specific marks.
+- Counted students based on multiple conditions.
+- Calculated average marks and percentages.
+- Retrieved student details using Student ID.
+- Filtered students scoring above 80%.
+- Generated email addresses using text functions.
+- Extracted year, month, and day from enrollment dates.
+
+### 2. 💰 Sales Data Sheet
+
+The Sales Data Sheet contains sales transactions with product, region, salesperson, amount, date, and discount information.
+
+**Main Columns:**
+
 - Sales ID
 - Product
 - Region
 - Salesperson
 - Amount
 - Date
+- Discount Rate
+- Discount Amount
+- Final Amount
+- Rounded Final Amount
+- Fixed 5% Discount
+- Discount Eligibility
+- Product Price
+- Month
 
-**Purpose:** Used for sales calculations, commission calculation, conditional analysis, and product sales lookup.
+**Functions Practiced:**
 
-### 3. Employee Data
+- IF
+- AND
+- OR
+- SUMIF
+- SUMIFS
+- AVERAGEIF
+- VLOOKUP
+- INDEX
+- MATCH
+- IFERROR
+- XLOOKUP
+- XMATCH
+- OFFSET
+- ROUND
+- CEILING
+- FLOOR
+- TEXT
 
-This sheet contains employee information.
+**Key Learning Outcomes:**
 
-**Columns:**
+- Calculated discounts and final sales amounts.
+- Applied discount eligibility conditions.
+- Calculated product-wise sales totals.
+- Calculated region-wise sales totals.
+- Retrieved sales information using Sales ID.
+- Found salesperson performance.
+- Used INDEX and MATCH together for dynamic searches.
+- Retrieved information using XLOOKUP.
+- Found product positions using XMATCH.
+- Created dynamic sales calculations using OFFSET.
+- Extracted month names from transaction dates.
+
+### 3. 👨‍💼 Employee Sheet
+
+The Employee Sheet contains employee records, department information, salary details, joining dates, and lookup results.
+
+**Main Columns:**
+
 - Employee ID
-- Name
+- Employee Name
 - Department
 - Salary
 - Joining Date
-
-**Purpose:** Used for salary lookup, employee search, position matching, and joining date analysis.
-
----
-
-## 📝 Main Project Tasks
-
-### Task 1: Student Grade Classification
-
-**Sheet:** Student Analysis
-
-**Functions Used:** AVERAGE, IF, Nested IF
-
-**Description:**
-
-Calculate the average marks of each student and classify students into different grades based on their average marks.
-
-**Grade Criteria:**
-
-| Average Marks | Grade |
-|---|---|
-| 80 and above | A |
-| 60–79 | B |
-| 50–59 | C |
-| Below 50 | D |
-
-**Formula:**
-
-`=AVERAGE('Students Grade'!C2:E2)`
-
-`=IF(C2>=80,"A",IF(C2>=60,"B",IF(C2>=50,"C","D")))`
-
-### Task 2: Count Students Scoring Above 60
-
-**Sheet:** Student Analysis
-
-**Function Used:** COUNTIFS
-
-**Description:**
-
-Count the number of students who scored more than 60 marks in different subjects.
-
-**Formula Example:**
-
-`=COUNTIFS(C2:C21,">60")`
-
-### Task 3: Product Sales Lookup
-
-**Sheet:** Sales Analysis
-
-**Function Used:** VLOOKUP
-
-**Description:**
-
-Retrieve the sales amount using a selected Sales ID. A dropdown list is used to select the Sales ID dynamically.
-
-**Formula:**
-
-`=VLOOKUP(G2,$A$2:$E$21,5,FALSE)`
-
-### Task 4: Employee Salary Lookup System
-
-**Sheet:** Employee Analysis
-
-**Function Used:** XLOOKUP
-
-**Description:**
-
-Retrieve employee salary by selecting an Employee ID from a dropdown list.
-
-**Formula:**
-
-`=XLOOKUP(G3,$A$2:$A$21,$D$2:$D$21,"Not Found")`
-
-### Task 5: Employee Joining Date Analysis
-
-**Sheet:** Employee Analysis
-
-**Functions Used:** XLOOKUP, YEAR, MONTH, DAY
-
-**Description:**
-
-Retrieve an employee's joining date and analyze the year, month, and day separately.
-
-### Task 6: High-Performing Students Filter
-
-**Sheet:** Student Analysis
-
-**Function Used:** FILTER
-
-**Description:**
-
-Display students whose average marks are greater than 80.
-
-**Formula Example:**
-
-`=FILTER(A2:D21,C2:C21>80)`
-
----
-
-## 📚 Additional Excel Topics Covered
-
-### 1. Relative & Absolute References
-
-**Sheet:** Sales Analysis
-
-Learned how cell references behave when formulas are copied to other cells.
-
-- Relative Reference
-- Absolute Reference
-- Formatting
-- Data Input
-
-A commission calculation was also practiced using a fixed commission rate.
-
-### 2. Logical Functions
-
-**Sheet:** Student Analysis
-
-**Functions Used:** IF, AND, OR, Nested IF
-
-Used logical conditions to check student performance and display results such as Pass, Fail, Excellent, and Normal.
-
-### 3. Conditional Sales Analysis
-
-**Sheet:** Sales Analysis
-
-**Functions Used:** SUMIFS, AVERAGEIFS
-
-- SUMIFS calculates total sales based on a selected region.
-- AVERAGEIFS calculates average sales based on a selected region.
-
-Dropdown selection is used for dynamic analysis.
-
-### 4. Lookup Functions
-
-**Sheets:** Sales Analysis and Employee Analysis
-
-**Functions Used:** VLOOKUP, XLOOKUP, XMATCH
-
-Used to search and retrieve information from datasets.
-
-### 5. Dynamic Search Analysis
-
-**Sheet:** Employee Analysis
-
-**Functions Used:** INDEX, MATCH
-
-Used to retrieve employee salary based on Employee ID.
-
-**Formula:**
-
-`=INDEX($D$2:$D$21,MATCH(K2,$A$2:$A$21,0))`
-
-### 6. Text Manipulation & Email Generation
-
-**Sheet:** Student Analysis
-
-**Functions Used:**
+- First Name
+- Uppercase Name
+- Lowercase Name
+- Department in Lowercase
+- Department in Uppercase
+- Tenure in Years
+- Service Duration
+- First Name
+- Last Name
+- Full Name
+- Email Address
+
+**Functions Practiced:**
 
 - LEFT
 - FIND
+- MID
+- UPPER
+- LOWER
+- TRIM
+- SUBSTITUTE
+- TEXT
+- YEAR
+- MONTH
+- DAY
+- TODAY
+- XLOOKUP
+- INDEX
+- MATCH
+- XMATCH
+- INDIRECT
+- COUNTIFS
+- AVERAGEIF
+- MAX
+- MIN
+
+**Key Learning Outcomes:**
+
+- Extracted first names and last names.
+- Converted names into uppercase and lowercase.
+- Created employee email addresses.
+- Calculated employee service duration.
+- Retrieved employee details using Employee ID.
+- Searched employee salaries and departments.
+- Used XLOOKUP for dynamic employee searches.
+- Used INDIRECT for dynamic cell references.
+- Analyzed department-wise average salaries.
+- Identified the highest and lowest employee salaries.
+- Counted employees based on department and salary conditions.
+
+---
+
+## 📚 Excel Functions Covered
+
+### 1. Cell References and Formatting
+- Relative Cell Reference
+- Absolute Cell Reference
+- Data Input
+- Currency Formatting
+- Date Formatting
+- Number Formatting
+- Custom Formatting
+
+### 2. Logical Functions
+- IF
+- Nested IF
+- AND
+- OR
+
+### 3. Conditional Functions
+- COUNTIFS
+- SUMIF
+- SUMIFS
+- AVERAGEIF
+- AVERAGEIFS
+
+### 4. Lookup and Reference Functions
+- VLOOKUP
+- XLOOKUP
+- XMATCH
+- INDEX
+- MATCH
+- INDEX + MATCH
+- IFERROR
+- INDIRECT
+- OFFSET
+
+### 5. Text Functions
+- LEFT
+- FIND
+- MID
 - UPPER
 - LOWER
 - SUBSTITUTE
+- TRIM
+- TEXT
 
-**Description:**
+### 6. Mathematical Functions
+- ROUND
+- ROUNDUP
+- ROUNDDOWN
+- ABS
+- CEILING
+- FLOOR
+- SUM
+- AVERAGE
+- MAX
+- MIN
 
-Practiced extracting first names, converting text into uppercase and lowercase, and generating sample email addresses from student names.
+### 7. Date and Time Functions
+- YEAR
+- MONTH
+- DAY
+- TODAY
+- Date Difference
+- TEXT Date Formatting
 
-**Formula Examples:**
-
-`=LEFT(E2,FIND(" ",E2)-1)`
-
-`=UPPER(E2)`
-
-`=LOWER(E5)`
-
-`=LOWER(SUBSTITUTE(J2," ",".")&"@gmail.com")`
-
-*Note: Generated email addresses are practice examples, not verified email accounts.*
-
-### 7. INDIRECT Function
-
-**Sheet:** Student Analysis
-
-Used INDIRECT to create a cell reference dynamically and retrieve the selected student's information.
-
-### 8. OFFSET Function
-
-**Sheet:** Student Analysis
-
-Used OFFSET to return a value from a cell based on a selected student's position.
-
-### 9. Date & Time Functions
-
-**Sheet:** Student Analysis
-
-**Functions Used:** XLOOKUP, YEAR, MONTH, DAY, TODAY
-
-Used to retrieve enrollment dates and extract year, month, and day.
-
-### 10. Mathematical Functions
-
-**Sheet:** Sales Analysis
-
-**Functions Used:** ROUND, ROUNDUP, ROUNDDOWN
-
-Used to practice rounding commission-related calculated values.
+### 8. Dynamic Array Functions
+- FILTER
 
 ---
 
-## 🎨 Formatting & Data Input
+## 📈 Project Highlights
 
-**Sheets:** Student Analysis, Sales Analysis, Employee Analysis
+Some important activities completed in this project:
 
-Formatting and data input techniques were practiced to make the workbook organized and easy to understand.
-
-**Formatting Techniques:**
-- Bold headings
-- Cell background colours
-- Borders
-- Text alignment
-- Date formatting
-- Number and currency formatting
-- Proper column widths
-
-**Data Input Techniques:**
-- Entering data into rows and columns
-- Using dropdown lists
-- Data Validation
-- Selecting IDs and regions dynamically
+- Student grade classification using logical formulas.
+- Student performance analysis using COUNTIFS and AVERAGEIF.
+- Dynamic student searches using VLOOKUP.
+- Filtering students with percentages above 80%.
+- Sales discount calculations.
+- Product-wise and region-wise sales analysis.
+- Salesperson performance lookup.
+- Dynamic sales calculations using OFFSET.
+- Employee salary and department lookups.
+- Department-wise salary analysis.
+- Employee service duration calculations.
+- Dynamic cell references using INDIRECT.
 
 ---
 
-## 🛠️ Tools & Technologies
+## 💡 What I Learned
+
+While working on this project, I learned how to use Excel not only for storing data but also for analyzing and processing information.
+
+My key learnings include:
+
+1. Understanding how formulas and functions work.
+2. Applying logical conditions to real datasets.
+3. Performing calculations using mathematical functions.
+4. Searching and retrieving information dynamically.
+5. Working with multiple conditions using COUNTIFS and SUMIFS.
+6. Handling dates and text data.
+7. Creating dynamic calculations.
+8. Identifying and correcting formula errors.
+9. Organizing large datasets effectively.
+10. Improving analytical and problem-solving skills.
+
+---
+
+## 🧠 Challenges & Problem Solving
+
+During this project, I faced different challenges while applying formulas and functions.
+
+Some of the challenges included:
+
+- Understanding the correct cell references.
+- Fixing incorrect formula results.
+- Working with multiple conditions.
+- Handling missing lookup values.
+- Correcting date-related formula references.
+- Maintaining consistency in sales calculations.
+- Understanding the difference between exact and approximate lookup results.
+
+By practicing and correcting these issues, I improved my understanding of Excel and became more confident in using formulas.
+
+---
+
+## 🌟 Skills Developed
 
 - Microsoft Excel
-- Excel Formulas
+- Data Analysis
+- Data Management
+- Logical Thinking
+- Problem Solving
+- Formula Application
 - Data Validation
-- Conditional Calculations
-- Lookup Functions
-- Data Analysis Techniques
+- Lookup Operations
+- Date and Text Manipulation
+- Analytical Skills
 
 ---
 
-## 💡 Key Learning Outcomes
+## 🔮 Future Improvements
 
-After completing this project, I gained practical knowledge of:
+In the future, I would like to expand this project by learning and implementing:
 
-- Working with structured datasets.
-- Writing and applying Excel formulas.
-- Using logical conditions.
-- Performing calculations on multiple criteria.
-- Searching and retrieving data dynamically.
-- Extracting and modifying text.
-- Working with dates and mathematical calculations.
-- Creating dropdown lists using Data Validation.
-- Organizing and formatting worksheets.
-- Improving data analysis skills.
+- Pivot Tables
+- Pivot Charts
+- Conditional Formatting
+- Data Validation and Dropdown Lists
+- Excel Dashboards
+- Advanced Charts and Visualizations
+- Power Query
+- Power Pivot
+- More advanced data analysis techniques
 
 ---
 
-## 🚀 Conclusion
+## 🙏 Acknowledgement
 
-The **Fundamental Booster – PR.1** project helped me understand how Excel functions can be used to solve practical data-related problems.
+I would like to express my gratitude to my teachers and mentors for their guidance and support throughout this learning journey.
 
-By working with student, sales, and employee datasets, I gained hands-on experience with different Excel formulas and analysis techniques.
+Their explanations, practical assignments, and continuous encouragement helped me understand Excel concepts and apply them to practical datasets.
 
-This project is an important step in improving my Excel knowledge and building a strong foundation in data analysis.
+I am also thankful for the opportunity to work on this project and improve my technical skills through hands-on practice.
 
 ---
 
@@ -361,25 +388,29 @@ This project is an important step in improving my Excel knowledge and building a
 
 **Digna Vora**
 
-B.Sc. IT – Semester 1  
-Vidhyadeep University
+🎓 B.Sc. IT – Semester 1  
+🏫 Vidhyadeep University
 
-**Project:** Fundamental Booster – PR.1
+**Project:** Excel PR.1 – Fundamental Booster
 
-**Area of Interest:**
-- Data Analytics
-- Microsoft Excel
-- Python
-- SQL
-- Artificial Intelligence
-- Machine Learning
+**Learning Focus:** Excel | Data Analysis | Formulas | Functions | Data Management
 
 ---
 
-## ⭐ Thank You!
+## ⭐ Conclusion
 
-Thank you for visiting my project!
+The **Excel PR.1 – Fundamental Booster** project was a valuable learning experience.
 
-I am continuously learning new technologies and improving my technical skills through practical projects.
+It helped me understand how different Excel functions can be combined to solve practical data-related problems.
 
-**Learning • Practicing • Growing 🚀**
+From basic formulas to advanced lookup and reference functions, this project gave me an opportunity to practice, explore, identify mistakes, and improve my Excel skills.
+
+This is an important step in my journey toward becoming better at data analysis and working with data.
+
+**Learning by doing, improving with practice, and growing with every project!** 🚀
+
+---
+
+⭐ If you find this project useful, feel free to explore the workbook and learn from the examples.
+
+**Thank You!**
