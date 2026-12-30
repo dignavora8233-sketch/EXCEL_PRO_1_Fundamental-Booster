@@ -287,6 +287,10 @@ The Employee Sheet contains employee records, department information, salary det
 
 ---
 
+## 🎬✨Explanation Video:
+https://drive.google.com/file/d/158SChWqN9-OdW1Q-FkIiBA8Dr6PJOmGH/view?usp=sharing
+
+
 ## 📈 Project Highlights
 
 Some important activities completed in this project:
